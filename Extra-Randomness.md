@@ -16,7 +16,10 @@ If a [generating charm](#Generation) is placed on an altar, the altar will gener
 If a [functioning charm](#Function) is placed on an altar, the altar will perform certain actions based on the functioning charm at the cost of some meme power.
 
 ## Special Effects
-Currently, items that have special effects when placed on pedestals are:
+Currently, items that have special effects when placed on altars are:
 - Lex's Wand of Banishing
 - Golden Egg
 - Shocker
+
+### Golden Egg
+The golden egg, when placed on an altar, will throw eggs everywhere.
