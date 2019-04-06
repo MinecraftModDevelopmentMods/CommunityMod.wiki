@@ -15,6 +15,9 @@ If a [generating charm](#Generation) is placed on an altar, the altar will gener
 
 If a [functioning charm](#Function) is placed on an altar, the altar will perform certain actions based on the functioning charm at the cost of some meme power.
 
+### Transferring Meme Power
+Meme power are mainly transported with [Meme Capacitors](#Meme-Capacitors). Clicking on the side of a meme capacitor with a meme wrench will configure the side to input/output/none. The maximum range between two capacitors is 8 blocks.
+
 ## Special Effects
 Currently, items that have special effects when placed on altars are:
 - Lex's Wand of Banishing
