@@ -19,7 +19,7 @@ If a [functioning charm](#Function) is placed on an altar, the altar will perfor
 Meme power are mainly transported with [Meme Capacitors](#Meme-Capacitors). Clicking on the side of a meme capacitor with a meme wrench will configure the side to input/output/none. The maximum range between two capacitors is 8 blocks.
 
 Below is an example of a simple meme power network:
-![Power Network](https://imgur.com/a/65cUPZJ.png)
+![](https://imgur.com/a/65cUPZJ.png)
 
 ## Special Effects
 Currently, items that have special effects when placed on altars are:
