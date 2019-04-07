@@ -18,9 +18,6 @@ If a [functioning charm](#Function) is placed on an altar, the altar will perfor
 ### Transferring Meme Power
 Meme power are mainly transported with [Meme Capacitors](#Meme-Capacitors). Clicking on the side of a meme capacitor with a meme wrench will configure the side to input/output/none. The maximum range between two capacitors is 8 blocks.
 
-Below is an example of a simple meme power network:
-![](https://imgur.com/a/65cUPZJ.png)
-
 ## Special Effects
 Currently, items that have special effects when placed on altars are:
 - Lex's Wand of Banishing
